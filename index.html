@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pranith Bychanahalli Hiriyannagowda, Graduate AI / ML Engineer</title>
+<meta name="description" content="MSc AI and Machine Learning student at the University of Limerick. Projects in payment fraud detection, language model apps and computer vision, with tested results.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pranith Bychanahalli Hiriyannagowda, Graduate AI / ML Engineer">
+<meta property="og:description" content="Projects in payment fraud detection, language model apps and computer vision, with tested results.">
+<meta property="og:url" content="https://pranitthbh.github.io/">
+<meta property="og:image" content="https://pranitthbh.github.io/images/share.jpg">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="top">
+  <nav aria-label="Page sections">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="intro" aria-labelledby="name">
+    <div class="intro-text">
+      <h1 id="name" translate="no">Pranith Bychanahalli Hiriyannagowda</h1>
+      <p class="role">Graduate AI / ML Engineer</p>
+      <p class="summary">I’m an MSc student at the University of Limerick who builds and tests machine learning projects, from payment fraud detection to a live app that answers questions about the EU AI Act.</p>
+      <ul class="actions">
+        <li><a class="button main" href="Pranith-Hiriyannagowda-CV.pdf" download>Download CV</a></li>
+        <li><a class="button" href="https://github.com/Pranitthbh">GitHub</a></li>
+        <li><a class="button" href="https://www.linkedin.com/in/pranith-bh/">LinkedIn</a></li>
+        <li><a class="button" href="mailto:pranithbh3502@gmail.com">Email</a></li>
+      </ul>
+      <p class="available">Available from September 2027, and for internships from June&nbsp;2027. Based in Limerick, Ireland.</p>
+    </div>
+
+    <div class="intro-app">
+      <p class="phone-only">Someone asks my EU AI Act Assistant: “Do I have to tell customers that they are talking to a chatbot?”</p>
+      <picture>
+        <source media="(max-width: 640px)" srcset="images/act-answer-phone.webp" width="860" height="516">
+        <img src="images/act-answer.webp" width="1440" height="1107" fetchpriority="high" alt="The EU AI Act Assistant is asked if customers must be told that they are talking to a chatbot. It answers yes, unless it would be obvious, based on Article 50 of the Act.">
+      </picture>
+      <div class="intro-try">
+        <a class="button try" href="https://eu-ai-act-assistant.onrender.com/">Open the live app</a>
+        <p>The first visit can take about a minute, because the free server sleeps.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title" class="wrap">Main projects</h2>
+
+    <article class="project" aria-labelledby="fraud-title">
+      <div class="wrap project-grid">
+        <div class="project-text">
+          <h3 id="fraud-title">Payment Fraud Investigator</h3>
+          <dl class="story">
+            <div>
+              <dt>Problem</dt>
+              <dd>Fraud is rare. Someone has to find the few risky payments among many honest ones, and explain why they look risky.</dd>
+            </div>
+            <div>
+              <dt>What I built</dt>
+              <dd>Three fraud models and an AI agent, using 1.85&nbsp;million simulated card payments. The agent looks into risky payments with read-only database access and drafts a report. A person must approve each report before it is saved.</dd>
+            </div>
+            <div class="result">
+              <dt>Result</dt>
+              <dd><strong>1,844 of&nbsp;2,012 frauds caught</strong> That is 91.7%, by the best model (gradient boosting) on 525,661 later payments not used in training. Of the payments it flagged, 95.1% were fraud.</dd>
+            </div>
+            <div>
+              <dt>Limit</dt>
+              <dd>In a test on 20 payments, the agent was not proven better than the model score alone.</dd>
+            </div>
+          </dl>
+          <p class="tools" translate="no">PyTorch, scikit-learn, PostgreSQL, MLflow, Ollama, Streamlit, Docker</p>
+          <p class="links"><a href="https://github.com/Pranitthbh/payment-fraud-investigator">Payment Fraud Investigator code</a></p>
+        </div>
+        <figure>
+          <picture>
+            <source media="(max-width: 640px)" srcset="images/fraud-report-phone.webp" width="860" height="373">
+            <img src="images/fraud-report.webp" width="1200" height="1773" loading="lazy" alt="A case report in the dashboard for a simulated payment of $1,039.42. The risk score is over 0.99 and the AI recommends fraud.">
+          </picture>
+          <figcaption>A case report in the dashboard. The payment is simulated.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="project tinted" aria-labelledby="act-title">
+      <div class="wrap project-grid wide-picture">
+        <div class="project-text">
+          <h3 id="act-title">EU AI Act Assistant</h3>
+          <dl class="story">
+            <div>
+              <dt>Problem</dt>
+              <dd>People ask about the EU AI Act in everyday words, but the answers sit in long legal text.</dd>
+            </div>
+            <div>
+              <dt>What I built</dt>
+              <dd>A live web app that searches 753 pieces of the law by meaning. A language model answers only from the 20 closest pieces, and the app shows the articles behind each answer.</dd>
+            </div>
+            <div class="result">
+              <dt>Result</dt>
+              <dd><strong>Right paragraphs found for 25 of&nbsp;28 questions</strong> Keyword search found them for 9 of the same 28 questions.</dd>
+            </div>
+            <div>
+              <dt>Limit</dt>
+              <dd>It can be wrong. In the first full run, before the last search improvements, 20 of&nbsp;28 answers were right. An AI assistant marked that run against answers I had approved.</dd>
+            </div>
+          </dl>
+          <p class="tools" translate="no">Python, RAG, FastAPI, Groq, Docker, Render, GitHub Actions</p>
+          <p class="links">
+            <a href="https://eu-ai-act-assistant.onrender.com/">EU AI Act Assistant live app</a>
+            <a href="https://github.com/Pranitthbh/eu-ai-act-assistant">EU AI Act Assistant code</a>
+          </p>
+          <p class="note">The first visit to the live app can take about a minute. Student project, not legal advice.</p>
+        </div>
+        <figure>
+          <picture>
+            <source media="(max-width: 640px)" srcset="images/act-not-found-phone.webp" width="860" height="344">
+            <img src="images/act-not-found.webp" width="1440" height="679" loading="lazy" alt="The app is asked who owns the copyright of a picture made with AI. It answers: I can’t find this in the Act.">
+          </picture>
+          <figcaption>Asked “If I make a picture with AI, do I own the copyright?”, the app says it can’t find this in the Act. In the first full run, it did so for all 7 questions the law does not cover.</figcaption>
+        </figure>
+      </div>
+    </article>
+  </section>
+
+  <section class="wrap" aria-labelledby="smaller-title">
+    <h2 id="smaller-title">Smaller projects</h2>
+
+    <article class="small" aria-labelledby="gi-title">
+      <img src="images/gi-classifier.webp" width="1000" height="584" loading="lazy" alt="The result page of the GI Image Classifier, with a grey box over the uploaded image.">
+      <div>
+        <h3 id="gi-title">GI Image Classifier</h3>
+        <p class="team">Built alone, as my internship project, then retrained with a fairer test</p>
+        <p>Sorts endoscopy images of the digestive system into 8 classes. It got <strong>1,071 of&nbsp;1,196 test images right (89.5%)</strong>. Its weakest class is esophagitis, where it found 63.3% of the cases.</p>
+        <p class="note">For learning only, not for medical diagnosis. The endoscopy image is covered on purpose.</p>
+        <p class="links"><a href="https://github.com/Pranitthbh/gi-disease-detection">GI Image Classifier code</a></p>
+      </div>
+    </article>
+
+    <article class="small" aria-labelledby="thermal-title">
+      <img src="images/thermal-sign.webp" width="1000" height="604" loading="lazy" alt="The web app reads a thermal image of a hand as the sign SUPER, with 74.5% confidence.">
+      <div>
+        <h3 id="thermal-title">Thermal Sign Interpretation</h3>
+        <p class="team">Team of 4, final-year project of my bachelor’s degree</p>
+        <p>Reads 4 hand signs from thermal images. I built the MobileNetV2 model, which got <strong>36 of&nbsp;41 test images right (87.8%)</strong>. The test is small, so one image changes the score by about 2.4 points.</p>
+        <p class="links"><a href="https://github.com/Pranitthbh/thermal-sign-interpretation">Thermal Sign Interpretation code</a></p>
+      </div>
+    </article>
+
+    <article class="small" aria-labelledby="dinner-title">
+      <img src="images/dinner-rush.webp" width="800" height="500" loading="lazy" alt="Dinner Rush seen from above: customers wait at tables while waiters, a chef and a health inspector move around the restaurant.">
+      <div>
+        <h3 id="dinner-title">Dinner Rush</h3>
+        <p class="team">Team of 3, AI for Games module at the University of Limerick</p>
+        <p>A 3D restaurant game in Unity and C#, where every other character runs on its own game AI. I was responsible for the customers, the chef, the difficulty and the player.</p>
+        <p class="links"><a href="https://github.com/Pranitthbh/dinner-rush">Dinner Rush code</a></p>
+      </div>
+    </article>
+  </section>
+
+  <div class="wrap record">
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <div>
+        <h3>Trainee AI Engineer (intern)</h3>
+        <p class="where">Inventeron Technologies and Business Solutions LLP, Bangalore, India<br>February to May 2026</p>
+        <ul>
+          <li>Built the GI image classifier alone in about 10 weeks, from raw images to a tested web app.</li>
+          <li>Trained a ResNet101V2 model with transfer learning to sort endoscopy images into 8 classes.</li>
+          <li>Built the Flask web app, with user login, a SQLite database and a score for each class.</li>
+          <li>Ran unit, integration and end-to-end tests, and fixed prediction and interface bugs.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <div>
+        <h3>MSc Artificial Intelligence and Machine Learning</h3>
+        <p class="where">University of Limerick, Ireland<br>September 2026 to September 2027 (expected)</p>
+        <p>Modules: Machine Vision, Text Analytics and NLP, Machine Learning, Evolutionary Computation and Humanoid Robotics, AI for Games.</p>
+        <h3>BE Information Science and Engineering</h3>
+        <p class="where">Malnad College of Engineering (VTU), Hassan, India<br>December 2022 to June 2026, CGPA 8.28&nbsp;/&nbsp;10</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <div>
+        <p>I am a co-author of both papers.</p>
+        <h3><a href="https://doi.org/10.55041/ijsrem50106">Thermal-Aided Real Time Sign Interpretation: A Comprehensive Review</a></h3>
+        <p class="where">International Journal of Scientific Research in Engineering and Management (IJSREM), vol. 9, no. 6, June 2025</p>
+        <h3>Transfer Learning with MobileNetV2 for Efficient Hand Sign Detection</h3>
+        <p class="where">Presented at ICAIES 2025, Rajeev Institute of Technology, Hassan, India, December 2025</p>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, C, C#</dd></div>
+          <div><dt>Machine learning</dt><dd>TensorFlow, Keras, scikit-learn, CNNs, transfer learning, cross-validation, text classification</dd></div>
+          <div><dt>Vision and data</dt><dd>OpenCV, pandas, NumPy, Matplotlib</dd></div>
+          <div><dt>Apps and tools</dt><dd>Flask, Streamlit, SQLite, HTML/CSS, Git, Unity</dd></div>
+          <div><dt>Recent projects</dt><dd>PyTorch, PostgreSQL, Docker, FastAPI, retrieval-augmented generation (RAG), AI agents, MLflow</dd></div>
+          <div><dt>Coursework and training</dt><dd>SQL, R, Apache Spark, Hadoop MapReduce, Power BI (introduction)</dd></div>
+        </dl>
+        <p>I use AI coding tools, including Claude Code, to build my projects.</p>
+      </div>
+    </section>
+  </div>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Contact</h2>
+      <p class="ask">I’m looking for a graduate AI or machine learning job in Ireland from September 2027.</p>
+      <p><a class="address" translate="no" href="mailto:pranithbh3502@gmail.com">pranithbh3502@gmail.com</a></p>
+      <ul class="actions">
+        <li><a class="button try" href="Pranith-Hiriyannagowda-CV.pdf" download>Download CV</a></li>
+        <li><a class="button" href="https://www.linkedin.com/in/pranith-bh/">LinkedIn</a></li>
+        <li><a class="button" href="https://github.com/Pranitthbh">GitHub</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
