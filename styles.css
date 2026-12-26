@@ -13,7 +13,7 @@
   --yellow: #f3c74f;
   --tint: #ecf1ef;
   --line: #748981;
-  --edge: max(clamp(1.25rem, 4.5vw, 4.5rem), calc(50vw - 40.5rem));
+  --edge: clamp(1.25rem, 4.5vw, 4.5rem);
   color-scheme: light;
 }
 
@@ -35,7 +35,7 @@ a { color: var(--green); text-underline-offset: .2em; text-decoration-thickness:
 a:hover { text-decoration-thickness: 3px; }
 :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
 
-.wrap { padding-inline: var(--edge); }
+.wrap { max-width: 108rem; padding-inline: var(--edge); }
 .skip { position: absolute; left: var(--edge); top: -5rem; padding: .75rem 1rem; background: #fff; z-index: 1; }
 .skip:focus { top: .5rem; }
 .phone-only { display: none; }
